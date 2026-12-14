@@ -1,7 +1,8 @@
 ## Hello everyone 👋 I'm Oleg Berdyshev!
 
 Full-stack software engineer with 8 years of experience. Graduate student (MS in Information Systems) at Baylor University.
-Today I build information systems with AI agents inside closed feedback loops — my **AI factories** (see below).
+I turn AI-generated (vibe-coded) prototypes into maintainable, secure, production-ready systems, and I build
+information systems with AI agents inside closed feedback loops — my **AI factories** (see below).
 
 <br />
 
@@ -41,6 +42,7 @@ Today I build information systems with AI agents inside closed feedback loops �
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
 ![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)<br />
 ![Drizzle](https://img.shields.io/badge/drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
 ![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white)
@@ -66,6 +68,22 @@ Today I build information systems with AI agents inside closed feedback loops �
 ![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![LangChain](https://img.shields.io/badge/langchain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
+
+<br />
+
+# 🚀 What I do: AI prototype → production
+
+A prototype built with an AI coding tool shows the idea, but it is rarely ready for real users. I take
+vibe-coded MVPs and make them production-ready:
+
+- **Architecture:** clean, modular structure instead of one tangle of generated code.
+- **Security:** auth, RBAC and row-level security, secrets kept on the server.
+- **Data:** a real data model on PostgreSQL (Supabase, Neon, AWS RDS).
+- **Quality:** automated tests and CI/CD, so changes stop breaking what already works.
+- **Operations:** deploys on Vercel, Render, Fly, Railway or AWS, with observability.
+
+I do this work with the same AI factories described below: agents write the code, independent validators decide
+whether it ships.
 
 <br />
 
