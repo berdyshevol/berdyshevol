@@ -1,7 +1,7 @@
 ## Oleg Berdyshev
 
-I turn AI-generated (vibe-coded) prototypes into [maintainable, secure, production-ready systems](#-what-i-do-ai-prototype--production).
-I build them with [software factories](#-how-i-use-ai-now-software-factories).
+I turn AI-generated (vibe-coded) prototypes into [production-ready systems](#-what-i-do-ai-prototype--production).
+I build with [software factories](#-how-i-use-ai-now-software-factories): AI agents write the code; independent validators decide what is accepted.
 
 Full-stack software engineer with 8 years of experience. Graduate student (MS in Information Systems) at Baylor University.
 
