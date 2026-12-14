@@ -96,8 +96,9 @@ engineering practice. Requirements and user stories are written down, the archit
 tests, and every change must pass executable acceptance scenarios, CI gates and code review before it is accepted.
 Design and the final walk-through stay with a person.
 
-- **Validators of two kinds.** Deterministic: types, lint, unit and behaviour tests, architecture tests, executable
-  acceptance scenarios. Non-deterministic: AI review of architecture, code and security, checked against the ADRs.
+- **Validators of two kinds.**
+  1. **Deterministic:** types, lint, unit and behaviour tests, architecture tests, executable acceptance scenarios.
+  2. **Non-deterministic:** AI review of architecture, code and security, checked against the ADRs.
 - **Three feedback loops.**
   1. **Development** (before the pull request): ticket → spec update → plan → tests and code → validators.
   2. **Review** (on the pull request): AI review in the factory and again in GitHub Actions; fixes go into the same
