@@ -6,6 +6,57 @@ information systems with **software factories** (see below).
 
 <br />
 
+# 🚀 What I do: AI prototype → production
+
+A prototype built with an AI coding tool shows the idea, but it is rarely ready for real users. I take
+vibe-coded MVPs and make them production-ready:
+
+- **Architecture:** clean, modular structure instead of one tangle of generated code.
+- **Security:** auth, RBAC and row-level security, secrets kept on the server.
+- **Data:** a real data model on PostgreSQL (Supabase, Neon, AWS RDS).
+- **Quality:** automated tests and CI/CD, so changes stop breaking what already works.
+- **Operations:** deploys on Vercel, Render, Fly, Railway or AWS, with observability.
+
+I do this work with the same software factories described below: agents write the code, independent validators decide
+whether it ships.
+
+<br />
+
+# 🏭 How I use AI now: software factories
+
+*I engineer the builder; the builder builds the system.*
+
+I build software factories: a factory is a builder for information systems, and I design it with established software
+engineering practice. Requirements and user stories are written down, the architecture is layered and enforced by
+tests, and every change must pass executable acceptance scenarios, CI gates and code review before it is accepted.
+Design and the final walk-through stay with a person.
+
+- **Validators of two kinds.**
+  1. **Deterministic:** types, lint, unit and behaviour tests, architecture tests, executable acceptance scenarios.
+  2. **Non-deterministic:** AI review of architecture, code and security, checked against the ADRs.
+- **Three feedback loops.**
+  1. **Development** (before the pull request): ticket → spec update → plan → tests and code → validators.
+  2. **Review** (on the pull request): AI review in the factory and again in GitHub Actions; fixes go into the same
+     pull request, at most 3 rounds, then a person decides.
+  3. **Operations** (after deploy): walks of the deployed system and AI walks of user scenarios; every defect becomes a
+     new ticket.
+- **The factory is engineering.** A systematic defect in the system changes the factory that produced it, not only the
+  code. A rule that failed as a sentence in a prompt becomes a check that fails the build.
+
+### Where I have used it
+
+| | Version 1: booking and membership platform for a private club (private, in production) | Version 2: [**CareerBridge**](https://github.com/berdyshevol/careerbridge-csi5324) (Baylor graduate SE course, 5-person team, public) |
+|---|---|---|
+| Stack | TypeScript, Next.js App Router, PostgreSQL, clean architecture in 8 domain modules | Spring Boot 4, Next.js, PostgreSQL |
+| Size | 46-table data model, ~73,000 lines of production code, ~213,000 lines of tests | 77 Gherkin acceptance scenarios traced to use cases, one Playwright driver, the real stack |
+| Key validators | Boundary (architecture) tests + dependency-cruiser, behaviour tests written from user stories before the code, four review agents that may not fix | ArchUnit layer rules, acceptance tests, a Claude reviewer in CI that checks every pull request against the spec and all ADRs |
+
+[How the CareerBridge factory works →](https://github.com/berdyshevol/careerbridge-csi5324#how-it-was-built)
+
+**Tools:** Claude Code (custom skills, sub-agents, worktrees), MCP, GitHub Actions, Playwright.
+
+<br />
+
 # 💻 Tech Stack:
 
 ## Backend:
@@ -68,54 +119,3 @@ information systems with **software factories** (see below).
 ![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![LangChain](https://img.shields.io/badge/langchain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
-
-<br />
-
-# 🚀 What I do: AI prototype → production
-
-A prototype built with an AI coding tool shows the idea, but it is rarely ready for real users. I take
-vibe-coded MVPs and make them production-ready:
-
-- **Architecture:** clean, modular structure instead of one tangle of generated code.
-- **Security:** auth, RBAC and row-level security, secrets kept on the server.
-- **Data:** a real data model on PostgreSQL (Supabase, Neon, AWS RDS).
-- **Quality:** automated tests and CI/CD, so changes stop breaking what already works.
-- **Operations:** deploys on Vercel, Render, Fly, Railway or AWS, with observability.
-
-I do this work with the same software factories described below: agents write the code, independent validators decide
-whether it ships.
-
-<br />
-
-# 🏭 How I use AI now: software factories
-
-*I engineer the builder; the builder builds the system.*
-
-I build software factories: a factory is a builder for information systems, and I design it with established software
-engineering practice. Requirements and user stories are written down, the architecture is layered and enforced by
-tests, and every change must pass executable acceptance scenarios, CI gates and code review before it is accepted.
-Design and the final walk-through stay with a person.
-
-- **Validators of two kinds.**
-  1. **Deterministic:** types, lint, unit and behaviour tests, architecture tests, executable acceptance scenarios.
-  2. **Non-deterministic:** AI review of architecture, code and security, checked against the ADRs.
-- **Three feedback loops.**
-  1. **Development** (before the pull request): ticket → spec update → plan → tests and code → validators.
-  2. **Review** (on the pull request): AI review in the factory and again in GitHub Actions; fixes go into the same
-     pull request, at most 3 rounds, then a person decides.
-  3. **Operations** (after deploy): walks of the deployed system and AI walks of user scenarios; every defect becomes a
-     new ticket.
-- **The factory is engineering.** A systematic defect in the system changes the factory that produced it, not only the
-  code. A rule that failed as a sentence in a prompt becomes a check that fails the build.
-
-### Where I have used it
-
-| | Version 1: booking and membership platform for a private club (private, in production) | Version 2: [**CareerBridge**](https://github.com/berdyshevol/careerbridge-csi5324) (Baylor graduate SE course, 5-person team, public) |
-|---|---|---|
-| Stack | TypeScript, Next.js App Router, PostgreSQL, clean architecture in 8 domain modules | Spring Boot 4, Next.js, PostgreSQL |
-| Size | 46-table data model, ~73,000 lines of production code, ~213,000 lines of tests | 77 Gherkin acceptance scenarios traced to use cases, one Playwright driver, the real stack |
-| Key validators | Boundary (architecture) tests + dependency-cruiser, behaviour tests written from user stories before the code, four review agents that may not fix | ArchUnit layer rules, acceptance tests, a Claude reviewer in CI that checks every pull request against the spec and all ADRs |
-
-[How the CareerBridge factory works →](https://github.com/berdyshevol/careerbridge-csi5324#how-it-was-built)
-
-**Tools:** Claude Code (custom skills, sub-agents, worktrees), MCP, GitHub Actions, Playwright.
