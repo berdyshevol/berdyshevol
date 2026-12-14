@@ -94,8 +94,7 @@ whether it ships.
 I build software factories: a factory is a builder for information systems, and I design it with established software
 engineering practice. Requirements and user stories are written down, the architecture is layered and enforced by
 tests, and every change must pass executable acceptance scenarios, CI gates and code review before it is accepted.
-When a defect is systematic, I change the factory that produced it, and design and the final walk-through stay with a
-person.
+Design and the final walk-through stay with a person.
 
 - **Validators of two kinds.** Deterministic: types, lint, unit and behaviour tests, architecture tests, executable
   acceptance scenarios. Non-deterministic: AI review of architecture, code and security, checked against the ADRs.
@@ -105,7 +104,8 @@ person.
      pull request, at most 3 rounds, then a person decides.
   3. **Operations** (after deploy): walks of the deployed system and AI walks of user scenarios; every defect becomes a
      new ticket.
-- **The factory is engineering.** A rule that failed as a sentence in a prompt becomes a check that fails the build.
+- **The factory is engineering.** A systematic defect in the system changes the factory that produced it, not only the
+  code. A rule that failed as a sentence in a prompt becomes a check that fails the build.
 
 ### Where I have used it
 
