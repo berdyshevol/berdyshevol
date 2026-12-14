@@ -105,8 +105,7 @@ person.
      pull request, at most 3 rounds, then a person decides.
   3. **Operations** (after deploy): walks of the deployed system and AI walks of user scenarios; every defect becomes a
      new ticket.
-- **The factory is engineering.** A systematic defect in the system changes the factory that produced it, not only the
-  code. A rule that failed as a sentence in a prompt becomes a check that fails the build.
+- **The factory is engineering.** A rule that failed as a sentence in a prompt becomes a check that fails the build.
 
 ### Where I have used it
 
