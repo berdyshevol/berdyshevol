@@ -2,7 +2,7 @@
 
 Full-stack software engineer with 8 years of experience. Graduate student (MS in Information Systems) at Baylor University.
 I turn AI-generated (vibe-coded) prototypes into maintainable, secure, production-ready systems, and I build
-information systems with AI agents inside closed feedback loops — my **AI factories** (see below).
+information systems with **AI factories** (see below).
 
 <br />
 
