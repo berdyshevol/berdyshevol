@@ -2,7 +2,7 @@
 
 Full-stack software engineer with 8 years of experience. Graduate student (MS in Information Systems) at Baylor University.
 I turn AI-generated (vibe-coded) prototypes into maintainable, secure, production-ready systems, and I build
-information systems with **AI factories** (see below).
+information systems with **software factories** (see below).
 
 <br />
 
@@ -82,16 +82,20 @@ vibe-coded MVPs and make them production-ready:
 - **Quality:** automated tests and CI/CD, so changes stop breaking what already works.
 - **Operations:** deploys on Vercel, Render, Fly, Railway or AWS, with observability.
 
-I do this work with the same AI factories described below: agents write the code, independent validators decide
+I do this work with the same software factories described below: agents write the code, independent validators decide
 whether it ships.
 
 <br />
 
-# 🏭 How I use AI now: AI factories
+# 🏭 How I use AI now: software factories
 
-I don't use AI as autocomplete. For each task I build a factory sized to that task: AI agents write the code, and
-validators that are independent of them decide whether it is accepted. A person stays in the loop for design and the
-final walk through the system.
+*I engineer the builder; the builder builds the system.*
+
+I build software factories: a factory is a builder for information systems, and I design it with established software
+engineering practice. Requirements and user stories are written down, the architecture is layered and enforced by
+tests, and every change must pass executable acceptance scenarios, CI gates and code review before it is accepted.
+When a defect is systematic, I change the factory that produced it, and design and the final walk-through stay with a
+person.
 
 - **Validators of two kinds.** Deterministic: types, lint, unit and behaviour tests, architecture tests, executable
   acceptance scenarios. Non-deterministic: AI review of architecture, code and security, checked against the ADRs.
